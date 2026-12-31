@@ -164,10 +164,10 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
               <Image
-                src={imagePath("/images/art-of-living-featured.jpg")}
-                alt="The Art of Living contact improvisation series"
+                src={imagePath("/images/87-theartofliving-ci-041926.jpg")}
+                alt="Art of Living CI community — smiling dancers gathered together"
                 fill
-                className="object-cover"
+                className="object-cover object-top"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/60 to-transparent" />
