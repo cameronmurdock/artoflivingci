@@ -238,7 +238,7 @@ export default function MentorPage() {
                 Text {contactInfo.textNumber}
               </a>
               <a
-                href={contactInfo.instagram}
+                href="https://www.instagram.com/the.embodied.meditation"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="rounded-full border border-border/60 px-6 py-3 text-sm font-medium text-foreground transition-colors hover:border-warm/50 hover:text-warm"
