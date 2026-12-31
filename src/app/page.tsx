@@ -27,8 +27,8 @@ export default function Home() {
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(234,223,205,0.78)_0%,rgba(234,223,205,0.62)_26%,rgba(33,26,22,0.38)_58%,rgba(234,223,205,0.92)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,248,239,0.22),transparent_40%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(234,223,205,0.92)_0%,rgba(234,223,205,0.82)_26%,rgba(33,26,22,0.60)_58%,rgba(234,223,205,0.97)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,248,239,0.35),transparent_50%)]" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-4xl px-6 pt-16 text-center">

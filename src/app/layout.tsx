@@ -104,7 +104,7 @@ export default function RootLayout({
                 addressCountry: "US",
               },
               sameAs: [
-                "https://www.instagram.com/artoflivingci",
+                "https://www.instagram.com/the.embodied.meditation",
               ],
               areaServed: {
                 "@type": "City",
