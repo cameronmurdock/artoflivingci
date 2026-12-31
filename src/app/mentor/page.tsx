@@ -185,6 +185,71 @@ export default function MentorPage() {
         </div>
       </section>
 
+      {/* 1-on-1 Personal Coaching Section */}
+      <section className="px-6 pb-24">
+        <div className="mx-auto max-w-6xl">
+          <div className="rounded-[2rem] border border-warm/30 bg-gradient-to-br from-card to-card/60 p-10 md:p-14">
+            <p className="mb-4 text-sm uppercase tracking-[0.35em] text-warm">
+              Personal Coaching
+            </p>
+            <h2
+              className="text-4xl font-bold text-foreground md:text-5xl"
+              style={{ fontFamily: "var(--font-playfair)" }}
+            >
+              1-on-1 Work With Michael
+            </h2>
+            <p className="mt-4 text-lg leading-relaxed text-muted-foreground max-w-2xl">
+              Beyond teacher training, Michael offers deeply personalized 1-on-1
+              sessions tailored to wherever you are and wherever you want to go.
+              Whether you&apos;re looking to deepen a meditation practice, explore
+              somatic movement, reconnect with your body through dance, build
+              physical fitness, or simply get clearer on your goals — this is a
+              space to do that work with focused support and genuine care.
+            </p>
+            <p className="mt-4 text-lg leading-relaxed text-muted-foreground max-w-2xl">
+              Sessions are flexible, sliding-scale, and shaped entirely around
+              you. No prior experience needed in any of these areas — just a
+              willingness to show up and explore.
+            </p>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { label: "Meditation", desc: "Develop a sustainable, embodied meditation practice." },
+                { label: "Somatic Work", desc: "Reconnect with your body through mindful movement and awareness." },
+                { label: "Dance & Movement", desc: "Explore freedom, expression, and play in your body." },
+                { label: "Fitness & Wellbeing", desc: "Move toward your physical goals with intention and support." },
+              ].map(({ label, desc }) => (
+                <div key={label} className="rounded-2xl border border-border/50 bg-background/40 p-5">
+                  <span className="mt-1 block h-2 w-2 rounded-full bg-warm mb-3" />
+                  <p className="font-semibold text-foreground">{label}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">{desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-10 flex flex-wrap gap-4 items-center">
+              <p className="text-muted-foreground text-sm">
+                Reach out to get started:
+              </p>
+              <a
+                href={`sms:${contactInfo.rawPhone}`}
+                className="rounded-full bg-warm px-6 py-3 text-sm font-medium text-background transition-colors hover:bg-warm-light"
+              >
+                Text {contactInfo.textNumber}
+              </a>
+              <a
+                href={contactInfo.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-border/60 px-6 py-3 text-sm font-medium text-foreground transition-colors hover:border-warm/50 hover:text-warm"
+              >
+                DM on Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Gallery */}
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-6xl grid gap-6 md:grid-cols-3">
