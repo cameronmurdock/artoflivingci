@@ -157,9 +157,9 @@ export default function EventPage() {
           </h2>
 
           <div className="grid sm:grid-cols-2 gap-6 mb-10">
-            <div className="p-6 border border-warm/30 rounded-2xl bg-card ring-1 ring-warm/20">
-              <p className="text-sm text-warm mb-1">Early Bird</p>
-              <p className="text-3xl font-bold text-foreground mb-1">$242</p>
+            <div className="p-6 border border-warm/30 rounded-2xl bg-card ring-1 ring-warm/20 opacity-60">
+              <p className="text-sm text-warm mb-1">Early Bird <span className="ml-2 text-xs font-semibold uppercase tracking-wide text-red-400">— Sold Out</span></p>
+              <p className="text-3xl font-bold text-foreground mb-1 line-through">$242</p>
               <p className="text-xs text-muted-foreground">First 5 to register</p>
             </div>
 
