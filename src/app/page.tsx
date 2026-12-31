@@ -17,19 +17,8 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        {/* Background image */}
-        <div className="absolute inset-0">
-          <Image
-            src={imagePath("/images/39-theartofliving-ci-041926.jpg")}
-            alt="Art of Living CI community embracing and laughing together"
-            fill
-            className="object-cover object-center"
-            priority
-            sizes="100vw"
-          />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(234,223,205,0.97)_0%,rgba(234,223,205,0.95)_30%,rgba(33,26,22,0.90)_65%,rgba(234,223,205,0.99)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,248,239,0.50),transparent_50%)]" />
-        </div>
+        {/* Solid warm gradient background */}
+        <div className="absolute inset-0 bg-[linear-gradient(160deg,var(--color-background)_0%,#e8d9c0_40%,#c9b89a_100%)]" />
 
         <div className="relative z-10 mx-auto max-w-4xl px-6 pt-16 text-center">
           <div className="rounded-[2rem] border border-background/45 bg-background/28 px-5 py-8 shadow-[0_24px_80px_rgba(36,26,18,0.18)] backdrop-blur-[10px] md:px-10 md:py-10">
