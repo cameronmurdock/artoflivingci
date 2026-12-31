@@ -20,15 +20,15 @@ export default function Home() {
         {/* Background image */}
         <div className="absolute inset-0">
           <Image
-            src={imagePath("/images/hero-main.jpg")}
-            alt="Art of Living CI community dancing"
+            src={imagePath("/images/39-theartofliving-ci-041926.jpg")}
+            alt="Art of Living CI community embracing and laughing together"
             fill
-            className="object-cover"
+            className="object-cover object-center"
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(234,223,205,0.92)_0%,rgba(234,223,205,0.82)_26%,rgba(33,26,22,0.60)_58%,rgba(234,223,205,0.97)_100%)]" />
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,248,239,0.35),transparent_50%)]" />
+          <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(234,223,205,0.97)_0%,rgba(234,223,205,0.95)_30%,rgba(33,26,22,0.90)_65%,rgba(234,223,205,0.99)_100%)]" />
+          <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,248,239,0.50),transparent_50%)]" />
         </div>
 
         <div className="relative z-10 mx-auto max-w-4xl px-6 pt-16 text-center">
