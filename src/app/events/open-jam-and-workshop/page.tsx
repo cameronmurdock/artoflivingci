@@ -47,9 +47,8 @@ export default function OpenJamAndWorkshopPage() {
               curiosity move the practice forward.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              If you are brand new, start with the jam page and community
-              guidelines before attending so you understand the values and flow
-              of the room.
+              If you are brand new, read through the community guidelines before
+              attending so you understand the values and flow of the room.
             </p>
           </article>
 
@@ -68,14 +67,8 @@ export default function OpenJamAndWorkshopPage() {
             </div>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/jam"
-                className="rounded-full bg-warm px-5 py-3 text-sm font-medium text-background transition-colors hover:bg-warm-light"
-              >
-                Jam page
-              </Link>
-              <Link
                 href="/guidelines"
-                className="rounded-full border border-border/60 px-5 py-3 text-sm font-medium text-foreground transition-colors hover:border-warm/50 hover:text-warm"
+                className="rounded-full bg-warm px-5 py-3 text-sm font-medium text-background transition-colors hover:bg-warm-light"
               >
                 Guidelines
               </Link>
